@@ -1,0 +1,10 @@
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\obj\Debug\CabinetMedecin.csproj.AssemblyReference.cache
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\obj\Debug\CabinetMedecin.csproj.SuggestedBindingRedirects.cache
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\obj\Debug\CabinetMedecin.Properties.Resources.resources
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\obj\Debug\CabinetMedecin.csproj.GenerateResource.cache
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\obj\Debug\CabinetMedecin.csproj.CoreCompileInputs.cache
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\bin\Debug\CabinetMedecin.exe.config
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\bin\Debug\CabinetMedecin.exe
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\bin\Debug\CabinetMedecin.pdb
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\obj\Debug\CabinetMedecin.exe
+C:\Users\idris\source\repos\CabinetMedecin\CabinetMedecin\obj\Debug\CabinetMedecin.pdb
